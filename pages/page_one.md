@@ -1,8 +1,6 @@
-# Page one
+# The Advantages of Open Source Software
 [Go to page three](./index.html?page=page_three)
 
-
-## The Advantages of Open Source Software
 
 
 Open-source software is quite useful in the modern world. Being open sourced, such software offers several advantages to its users. These advantages can be divided into two categories according to its users. The first one is linked to personal advantages while the second one is organizational.
@@ -11,7 +9,7 @@ In the personal category, the focus point of the advantages are **skills and com
 While in the organizational category the focus shifts towards **software and economics.**
 
 
-### Personal
+## Personal
 In an article titled, "**What is Open Source Software? OSS Explained in Plain English**," Jessica Wilkins, highlights the benefits individuals such as developers, researchers, and students could have from open-source software. She showcases the benefits such as:
 
 - **Control over the code:** Anyone can use the code in whatever way they like. For instance, a person can view the code and modify parts of it to their advantage and create a custom version for themselves.
@@ -19,7 +17,7 @@ In an article titled, "**What is Open Source Software? OSS Explained in Plain En
 - **Community support:** Existing users make a large community with experience who can help newcomers by supporting them with resources and guidelines.
 - **Skill development:** Contributors entering the tech industry can develop their skills by not only learning for the community but also contributing themselves with their work.
 
-### Organizational
+## Organizational
 
 On the other hand, in an academic article, "**Open Source: Concepts, Benefits, and Challenges**," Mohammad AlMarzouq, Li Zheng, Guang Rong, and Varun Grover, list the organizational advantages as:
 
