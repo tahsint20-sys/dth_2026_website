@@ -1,12 +1,13 @@
-# Page two
+# The disadvantages of Open Source Software
 
-## This is the headline of your second page
+Where there are pros, there will also obviously be cons. The primary disadvantages of open-source software are:
+- **Not deadline-driven:** Projects have no deadlines, so users just have to rely on promises and might need to wait indefinitely. 
+- **guarantee on support:** There is no guarantee that someone will support the newcomers. It might happen, but it might also not. 
+- **Hidden costs:** While downloading is free, ownership is not. Training, customization, and migration can be quite costly. 
+- **Dependence:** Most of the community is dependent on a handful of people who contribute almost 80% of the entire code, while the rest have barely made any.
+- ** Risk of Abandonment:** Projects can easily die if volunteers stop contributing. Moreover, there might be security concerns if a project is solely managed by a burnt-out volunteer. 
+- **High entry barrier:** For non-tech users, the tool remains to be difficult.
 
-The text on this page is written in the file **pages/page_two.md**. The first line, starting with a single #, becomes the heading in the banner.
+## Sources
 
-There is only one HTML file, index.html. It holds the frame around the text: the navigation, the banner and the footer. The link in the navigation decides which markdown file is shown inside the frame. The words themselves live in a markdown file, which is much quicker to write than HTML. Many websites work the same way: the content is kept separately from the page that displays it.
-
-### Another headline
-
-1. Numbered lists work too
-2. Just start the lines with numbers
+- [Open Source: Concepts, Benefits, and Challenges (CAIS)](https://aisel.aisnet.org/cais/vol16/iss1/37/)
