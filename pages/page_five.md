@@ -1,6 +1,6 @@
 # What AI Changes and How to Stop It
 
-[Go to page four](page_four.md)
+[Back to page four](./index.html?page=page_four)
 
 ## What does AI change?
 According to Nets AI is used by the scammers to make their content look more realistic or believable. Through AI the scammers are producing not only text messages, adverts and webshops, but also imitating voices of people (Den Offentlige, 2026). Moreover, previously the scam messages were not fluently written in a language like Danish. However, with the use of AI they can now produce more realistic messages at a larger volume. 

@@ -1,6 +1,6 @@
 # MitID and Bank Fraud in Denmark
 
-[Go to page five](page_five.md)
+[Continue to page five](./index.html?page=page_five)
 
 ## What is the scam?
 It is a MitID scam, which starts off with a text message or an email. It tries to convince the recipient that it is authentically from MitID and requires the user to follow the provided link and update their MitID profile. However, this is only the first half of the story, which is done to gain trust; once trust is gained, the scammers follow up with a phone call claiming to be members of Danish banks such as AL Sydbank (Politirapporten, 2026). Through this call, they apply pressure and try to scam people, getting their personal information and extracting money from their accounts.
