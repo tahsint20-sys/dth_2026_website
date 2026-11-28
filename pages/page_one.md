@@ -28,7 +28,7 @@ There is also a common ground that both categories list, which is:
 
 - **Security:** With the software being open, technical flaws and security threats are easy to find and resolve.
 
-### Sources
+### References
 
 - [What is Open Source Software? OSS Explained in Plain English (freeCodeCamp)](https://www.freecodecamp.org/news/what-is-open-source-software-explained-in-plain-english/)
 - [Open Source: Concepts, Benefits, and Challenges (CAIS)](https://aisel.aisnet.org/cais/vol16/iss1/37/)

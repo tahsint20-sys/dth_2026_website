@@ -8,6 +8,7 @@ Where there are pros, there will also obviously be cons. The primary disadvantag
 - **Risk of Abandonment:** Projects can easily die if volunteers stop contributing. Moreover, there might be security concerns if a project is solely managed by a burnt-out volunteer. 
 - **High entry barrier:** For non-tech users, the tool remains to be difficult.
 
-## Sources
+### References
+
 
 - [Open Source: Concepts, Benefits, and Challenges (CAIS)](https://aisel.aisnet.org/cais/vol16/iss1/37/)

@@ -16,7 +16,9 @@ noScribe the transcription tool, was created by sociologist Kai Dröge. It has t
 
 I would definitely use it for my thesis transcription as it does not require its users to upload anything to cloud servers, and everything can be done in compliance with GDPR. However, I will always double-check the outputs, as auto-transcriptions might not be perfect. Finally, if I needed to shift or stop, I could, as transcriptions can be saved not only in formats such as plain text (.txt), HTML (.html), or subtitle files (.vtt) but also opened in other programs.
 
-### Sources
+### References
+
+es
 - [noScribe: project information, developer and funding](https://github.com/kaixxx/noScribe)
 - [GNU GPL v3.0 licence](https://github.com/kaixxx/noScribe/blob/main/LICENSE.txt)
 - [Main-branch commit history](https://github.com/kaixxx/noScribe/commits/main/)
